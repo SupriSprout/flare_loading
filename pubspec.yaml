@@ -8,16 +8,16 @@ environment:
   flutter: ">=1.7.8 <2.0.0"
 
 dependencies:
-  flare_flutter:
-    git:
-      url: https://github.com/KingMastana/Flare-Flutter.git
-      ref: stable
-      path: flare_flutter
   flutter:
     sdk: flutter
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flare_flutter:
+    git:
+      url: https://github.com/KingMastana/Flare-Flutter.git
+      ref: stable
+      path: flare_flutter
 
 flutter:
